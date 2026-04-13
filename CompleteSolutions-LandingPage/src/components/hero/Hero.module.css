@@ -1,0 +1,115 @@
+.hero {
+  padding: 5rem 2.5rem 4rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  border-bottom: 0.5px solid var(--color-border-tertiary);
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* LEFT SIDE */
+
+.content {}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-accent-primary);
+  margin-bottom: 1rem;
+}
+
+.heading {
+  font-size: 42px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.5px;
+}
+
+.subtext {
+  font-size: 17px;
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.primaryBtn {
+  background: var(--color-accent-primary);
+  color: #fff;
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--border-radius-md);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.primaryBtn:hover {
+  background: var(--color-accent-dark);
+}
+
+.outlineBtn {
+  background: transparent;
+  color: var(--color-accent-primary);
+  border: 0.5px solid var(--color-accent-primary);
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--border-radius-md);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.outlineBtn:hover {
+  background: var(--color-accent-light);
+}
+
+/* RIGHT SIDE */
+
+.visual {
+  background: var(--color-accent-light);
+  border-radius: var(--border-radius-lg);
+  padding: 2rem;
+  border: 0.5px solid #B5D4F4;
+}
+
+.statsHeader {
+  font-size: 12px;
+  color: var(--color-accent-primary);
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* STAT CARD */
+
+.statCard {
+  background: var(--color-background-primary);
+  border-radius: var(--border-radius-md);
+  border: 0.5px solid #B5D4F4;
+  padding: 1.25rem;
+}
+
+.statValue {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--color-accent-dark);
+}
+
+.statLabel {
+  font-size: 12px;
+  margin-top: 4px;
+}

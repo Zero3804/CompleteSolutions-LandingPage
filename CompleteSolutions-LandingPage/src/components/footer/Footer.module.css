@@ -1,0 +1,32 @@
+.footer {
+  border-top: 0.5px solid var(--color-border-tertiary);
+  padding: 1.5rem 2.5rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+/* LEFT */
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-accent-dark);
+}
+
+/* CENTER */
+
+.center {
+  text-align: center;
+}
+
+/* RIGHT */
+
+.right {
+  text-align: right;
+}

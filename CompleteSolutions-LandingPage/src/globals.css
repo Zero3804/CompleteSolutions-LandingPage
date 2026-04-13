@@ -1,0 +1,79 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Source+Sans+3:wght@300;400;500&display=swap');
+
+/* CSS Variables (Design System) */
+:root {
+  --color-text-primary: #042C53;
+  --color-text-secondary: #6B7C93;
+
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f9fbfd;
+
+  --color-border-tertiary: #e5eaf0;
+
+  --color-accent-primary: #185FA5;
+  --color-accent-dark: #0C447C;
+  --color-accent-light: #E6F1FB;
+
+  --border-radius-md: 8px;
+  --border-radius-lg: 16px;
+
+  --max-width: 1100px;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base */
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+
+  background: var(--color-background-primary);
+  color: var(--color-text-primary);
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography defaults */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  color: var(--color-text-primary);
+}
+
+p {
+  color: var(--color-text-secondary);
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons reset */
+button {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: none;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  display: block;
+}
